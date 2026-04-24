@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Signup - Library System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="login-body">
+    <div class="login-card">
+        <h2 style="color: #2c3e50;">Join Our Library</h2>
+        <p style="color: #7f8c8d;">Create a digital account to browse our collection.</p>
+        
+        <form action="/signup" method="post">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="password" name="password" placeholder="Create Password" required>
+            <button type="submit" class="btn btn-return" style="width: 100%; margin-top: 10px;">Create Account</button>
+        </form>
+        
+        <p style="margin-top: 20px; font-size: 14px;">
+            Already a member? <a href="/" style="color: #3498db; text-decoration: none;">Login here</a>
+        </p>
+    </div>
+</body>
+</html>
